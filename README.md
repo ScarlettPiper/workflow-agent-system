@@ -106,7 +106,7 @@ workflow-agent/
 ### Clone the repo
 
 ```bash
-git clone https://github.com/Pratham1815/workflow-agent.git
+git clone https://github.com/ScarlettPiper/workflow-agent-system.git
 cd workflow-agent
 ```
 
