@@ -110,6 +110,7 @@ git clone https://github.com/ScarlettPiper/workflow-agent-system.git
 cd workflow-agent
 ```
 
+
 ### 1. MongoDB setup
 
 Run MongoDB locally:
@@ -243,5 +244,8 @@ npm run dev
 
 Concept development, project implementation, configuration, and enhancements by Niharika Pandita.
 
+## Maintainer
+
+**Niharika Pandita**
 GitHub: [ScarlettPiper](https://github.com/ScarlettPiper)
 
