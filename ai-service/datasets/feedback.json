@@ -1,0 +1,14 @@
+{
+  "feedback": [
+    { "id": 1, "customer": "Aditi", "rating": 5, "comment": "Excellent service and fast delivery." },
+    { "id": 2, "customer": "Rohan", "rating": 2, "comment": "Product quality was below expectations." },
+    { "id": 3, "customer": "Sneha", "rating": 4, "comment": "Good experience overall, minor delay in delivery." },
+    { "id": 4, "customer": "Vikram", "rating": 1, "comment": "Very disappointed, item arrived damaged." },
+    { "id": 5, "customer": "Priya", "rating": 5, "comment": "Loved it! Will definitely order again." },
+    { "id": 6, "customer": "Karan", "rating": 3, "comment": "Average, nothing special." },
+    { "id": 7, "customer": "Neha", "rating": 5, "comment": "Fantastic support team, resolved my issue quickly." },
+    { "id": 8, "customer": "Arjun", "rating": 2, "comment": "Packaging could be better." },
+    { "id": 9, "customer": "Divya", "rating": 4, "comment": "Satisfied with the purchase." },
+    { "id": 10, "customer": "Manish", "rating": 5, "comment": "Best purchase this year!" }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "attendance": [
+    { "id": 1, "student": "Amit", "status": "present", "date": "2025-01-05" },
+    { "id": 2, "student": "Bhavna", "status": "present", "date": "2025-01-05" },
+    { "id": 3, "student": "Chirag", "status": "absent", "date": "2025-01-05" },
+    { "id": 4, "student": "Deepa", "status": "present", "date": "2025-01-05" },
+    { "id": 5, "student": "Esha", "status": "present", "date": "2025-01-05" },
+    { "id": 6, "student": "Farhan", "status": "absent", "date": "2025-01-05" },
+    { "id": 7, "student": "Gauri", "status": "present", "date": "2025-01-05" },
+    { "id": 8, "student": "Harsh", "status": "present", "date": "2025-01-05" },
+    { "id": 9, "student": "Isha", "status": "absent", "date": "2025-01-05" },
+    { "id": 10, "student": "Jatin", "status": "present", "date": "2025-01-05" }
+  ]
+}
