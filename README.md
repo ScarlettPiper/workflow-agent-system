@@ -239,8 +239,9 @@ npm run dev
 
 ---
 
-## Author
+## Credits
 
-**Prathamesh Desale**
-B.Tech CSE, MIT World Peace University, Pune
-GitHub: [github.com/Pratham1815](https://github.com/Pratham1815)
+Concept development, project implementation, configuration, and enhancements by Niharika Pandita.
+
+GitHub: [ScarlettPiper](https://github.com/ScarlettPiper)
+
